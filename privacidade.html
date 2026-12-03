@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Política de Privacidade do Pipeline - O Fato Esquecido.">
+  <title>Política de Privacidade · O Fato Esquecido</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar"><nav class="nav wrap" aria-label="Navegação principal">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">OF</span><span>Pipeline<small>O Fato Esquecido</small></span></a>
+    <div class="nav-links"><a href="index.html">Início</a><a href="termos.html">Termos</a><a href="privacidade.html" aria-current="page">Privacidade</a></div>
+  </nav></header>
+  <main class="wrap"><article class="doc">
+    <span class="eyebrow">Dados e transparência</span><h1>Política de Privacidade</h1>
+    <p class="updated">Versão preparada em 3 de dezembro de 2026. Vigência após publicação deste site.</p>
+    
+
+    <h2>1. Quem responde pelo tratamento</h2>
+    <p>O responsável pelo canal O Fato Esquecido administra a extensão documental vertical e decide quando conectar contas ou usar integrações. Contato para privacidade: <a href="mailto:ofatoesquecido@gmail.com">ofatoesquecido@gmail.com</a>.</p>
+
+    <h2>2. Este site institucional</h2>
+    <p>Estas páginas são estáticas. O site não tem formulário, conta de usuário, analytics, pixels de publicidade ou cookies próprios. Se hospedado pelo GitHub Pages, o GitHub registra o endereço IP dos visitantes para fins de segurança e opera a hospedagem sob sua própria Política de Privacidade. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">Informações do GitHub Pages</a>.</p>
+
+    <h2>3. Dados usados pela extensão local</h2>
+    <p>A extensão executada no computador pode tratar os dados abaixo quando o titular conecta e utiliza uma integração:</p>
+    <ul>
+      <li><strong>TikTok:</strong> Client Key, Client Secret, access token, refresh token, open_id, escopos autorizados e horários de expiração. As alterações dos escopos `user.info.basic` e `video.upload` foram selecionadas no portal, mas ainda não foram salvas junto à configuração que depende das URLs obrigatórias; o fluxo local preparado solicita apenas `video.upload`. O código OAuth, `state` e o verificador PKCE são temporários e não são gravados no disco.</li>
+      <li><strong>Facebook e Instagram:</strong> tokens autorizados e identificadores das contas/Página necessários às chamadas Graph API.</li>
+      <li><strong>YouTube:</strong> credenciais OAuth mantidas pela configuração local do Pipeline existente. Este site não acessa esses arquivos.</li>
+      <li><strong>Produção editorial:</strong> temas, roteiros, fontes, arquivos de mídia, áudio, vídeos e dados de qualidade armazenados nas pastas locais do projeto.</li>
+    </ul>
+
+    <h2>4. Finalidades e operações</h2>
+    <p>Os dados são usados para autenticar a conta autorizada, validar permissões, consultar dados mínimos do perfil e preparar a produção de documentários. A extensão pode enviar requisições às APIs oficiais das plataformas. A renovação de token é iniciada manualmente pelo responsável quando necessária; o TikTok pode rotacionar o refresh token, e o novo valor substitui o anterior no armazenamento local.</p>
+    <p>Quando a função TikTok de envio for habilitada e acionada por decisão expressa do responsável, o arquivo de vídeo selecionado será transferido para a caixa de entrada do TikTok por `video.upload`. O usuário conclui a revisão e a publicação no aplicativo TikTok. No momento, essa transferência não está habilitada; Direct Post e agendamento automático permanecem desativados.</p>
+
+    <h2>5. Armazenamento e segurança</h2>
+    <p>Tokens e segredos das integrações Facebook, Instagram e TikTok são armazenados separadamente em arquivos locais protegidos por DPAPI do Windows, vinculados ao usuário atual do computador. As credenciais OAuth do YouTube permanecem no armazenamento local do Pipeline existente. O site não recebe esses arquivos. Os dados temporários de `state`, PKCE e código de autorização existem apenas durante a sessão OAuth local e são descartados ao terminar.</p>
+    <p>As credenciais não devem ser coladas em chats, roteiros, repositórios públicos ou páginas do site. A proteção depende também da segurança do perfil Windows e do dispositivo usado.</p>
+
+    <h2>6. Compartilhamento</h2>
+    <p>Dados de autorização são enviados diretamente à plataforma correspondente para OAuth e chamadas autorizadas: TikTok, Meta/Facebook/Instagram ou Google/YouTube. O site institucional não envia dados às plataformas. Quando o responsável usa uma ferramenta de IA para pesquisa ou redação, o tema e o material editorial necessário podem ser enviados ao provedor da IA usado; tokens e segredos de integração não fazem parte desse fluxo intencionalmente.</p>
+
+    <h2>7. Retenção e controle</h2>
+    <p>Credenciais permanecem no computador enquanto a integração for mantida. O titular pode revogar o acesso nas configurações da plataforma e solicitar a remoção dos dados locais pelo contato de privacidade. Arquivos de produção permanecem até que o responsável os remova. Tokens podem expirar, ser rotacionados ou revogados antes da data informada pela plataforma.</p>
+
+    <h2>8. Crianças, anúncios e decisões automatizadas</h2>
+    <p>A integração não cria anúncios nem perfis publicitários. A ferramenta não decide publicar conteúdo sem aprovação humana. O fluxo não foi projetado para coletar dados de crianças.</p>
+
+    <h2>9. Alterações</h2>
+    <p>Esta política será revisada quando os recursos, escopos, dados tratados ou provedores mudarem. A versão vigente será publicada nesta página.</p>
+  </article></main>
+  <footer class="footer"><div class="footer-inner wrap"><span>© 2026 O Fato Esquecido</span><div class="footer-links"><a href="index.html">Início</a><a href="termos.html">Termos de Serviço</a></div></div></footer>
+</body></html>
