@@ -25,7 +25,7 @@
     <h2>3. Dados usados pela extensão local</h2>
     <p>A extensão executada no computador pode tratar os dados abaixo quando o titular conecta e utiliza uma integração:</p>
     <ul>
-      <li><strong>TikTok:</strong> Client Key, Client Secret, access token, refresh token, open_id, escopos autorizados e horários de expiração. As alterações dos escopos `user.info.basic` e `video.upload` foram selecionadas no portal, mas ainda não foram salvas junto à configuração que depende das URLs obrigatórias; o fluxo local preparado solicita apenas `video.upload`. O código OAuth, `state` e o verificador PKCE são temporários e não são gravados no disco.</li>
+      <li><strong>TikTok:</strong> Client Key, Client Secret, access token, refresh token, open_id, escopos autorizados e horários de expiração. Os escopos `user.info.basic` e `video.upload` estão disponíveis no Sandbox; o fluxo de envio local solicita `video.upload`. O código OAuth, `state` e o verificador PKCE são temporários e não são gravados no disco.</li>
       <li><strong>Facebook e Instagram:</strong> tokens autorizados e identificadores das contas/Página necessários às chamadas Graph API.</li>
       <li><strong>YouTube:</strong> credenciais OAuth mantidas pela configuração local do Pipeline existente. Este site não acessa esses arquivos.</li>
       <li><strong>Produção editorial:</strong> temas, roteiros, fontes, arquivos de mídia, áudio, vídeos e dados de qualidade armazenados nas pastas locais do projeto.</li>
@@ -33,7 +33,7 @@
 
     <h2>4. Finalidades e operações</h2>
     <p>Os dados são usados para autenticar a conta autorizada, validar permissões, consultar dados mínimos do perfil e preparar a produção de documentários. A extensão pode enviar requisições às APIs oficiais das plataformas. A renovação de token é iniciada manualmente pelo responsável quando necessária; o TikTok pode rotacionar o refresh token, e o novo valor substitui o anterior no armazenamento local.</p>
-    <p>Quando a função TikTok de envio for habilitada e acionada por decisão expressa do responsável, o arquivo de vídeo selecionado será transferido para a caixa de entrada do TikTok por `video.upload`. O usuário conclui a revisão e a publicação no aplicativo TikTok. No momento, essa transferência não está habilitada; Direct Post e agendamento automático permanecem desativados.</p>
+    <p>A extensão inclui um fluxo manual de Sandbox para `video.upload`. Somente após escolher um arquivo e confirmar expressamente, o arquivo selecionado será transferido para a caixa de entrada do TikTok; o usuário revisa e conclui qualquer publicação no aplicativo TikTok. Nenhum vídeo foi transferido até a data desta revisão. Direct Post e agendamento automático permanecem desativados.</p>
 
     <h2>5. Armazenamento e segurança</h2>
     <p>Tokens e segredos das integrações Facebook, Instagram e TikTok são armazenados separadamente em arquivos locais protegidos por DPAPI do Windows, vinculados ao usuário atual do computador. As credenciais OAuth do YouTube permanecem no armazenamento local do Pipeline existente. O site não recebe esses arquivos. Os dados temporários de `state`, PKCE e código de autorização existem apenas durante a sessão OAuth local e são descartados ao terminar.</p>
